@@ -1,5 +1,5 @@
 # 1. Escopo do Projeto
-A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos. Assim seria possível criar uma medida virtual para melhorar a comunicação entre instituição e pais ou responsáveis. Para que os pais estejam atentos ao que seu filho "Apronta" na instituição.
+A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos. Assim seria possível criar uma medida virtual para melhorar a comunicação entre instituição e pais ou responsáveis. Para que os pais estejam atentos ao que seu filho "Apronta" na instituição. 
 
 # 2. Problema
 ## 2.1 Instrução do Problema
@@ -11,12 +11,12 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Uma solução seria:**| Criação de um app para comunicação com os pais|
 
 ## 2.2 Problemas a Serem Resolvidos
-|   |   |
+|Problemas|Descrição|
 |---|---|
 |**Comunicação**|App ou bot no whatsapp para informar aos pais no caso de uma medida disciplinar ou suspensão|
 |**Falta da centralização de registros**| os registros serão centralizados no app para facilitar na criação de relatórios|
 # 3. Descrição da Parte Interessada e do Usuário
-|   |   |
+|Part. Interessada/Usuário|Descrição|
 |---|---|
 |**Pais ou Responsáveis** | Receberão notificações automáticas sobre ocorrências disciplinares, podendo acompanhar o comportamento do aluno em tempo real.|
 |**Coordenação / Direção Escolar** | Será responsável por registrar as ocorrências e acionar o sistema de comunicação. Terá acesso a relatórios sobre as notificações enviadas.|
@@ -32,10 +32,17 @@ O produto atuará como um elo entre os registros escolares e os responsáveis, a
  
 Além disso, o sistema terá um painel administrativo para que a equipe escolar possa gerenciar, consultar e elaborar relatórios a respeito das ocorrências registradas.
 ## 4.2 Resumo dos Recursos
+O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 
+* Professores: poderão registrar ocorrências disciplinares de forma simples e rápida.
+* Coordenação/Direção: terão controle total sobre os registros, podendo editar, excluir e gerar relatórios.
+* Pais/Responsáveis: receberão notificações imediatas sobre o comportamento dos alunos, via aplicativo ou WhatsApp.
+* Alunos: terão acesso ao próprio histórico de ocorrências, promovendo transparência e incentivo à boa conduta.
+* Equipe Pedagógica: Terão acesso as ocorrências e os registros
 # 5. Recursos do Produto (Funcionalidades)
-
-
+|Requisito|Descrição|
+|---|---|
+|Registro de ocorrências| |
 # 6. Restrições
 ## 6.1 Restrições de Design 
 
