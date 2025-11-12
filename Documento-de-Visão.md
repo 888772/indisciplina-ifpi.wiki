@@ -52,3 +52,5 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 ## 6.2 Restrições de Segurança
 
 ## 6.3 Restrições de Metodologia (Processo e Ferramentas)
+
+# 7. Fluxo do processo disciplinar
