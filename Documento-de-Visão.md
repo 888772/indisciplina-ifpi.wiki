@@ -1,20 +1,20 @@
 # 1. Escopo do Projeto
-delimitar as caracteristicas do projeto. Descrever do que se trata, deixando claro o contexto abordado
+A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos. Assim seria possível criar uma medida virtual para melhorar a comunicação entre instituição e pais. Para que os pais estejam atentos ao que seu filho "Apronta" na instituição.
 
 # 2. Problema
 ## 2.1 Instrução do Problema
-Tabela:
 |   |   |
 |---|---|
-|**O Problema é:**| descrever o problema|
-|**O que afeta:**| descrever o que/quem afeta|
-|**O impacto do problema é:**| que "prejuizo" causa|
-|**Uma solução seria:**| descrever a solução|
+|**O Problema é:**| Comunicação com os pais sobre as indisciplinas de seus filhos|
+|**O que afeta:**| Na comunicação entre instituição e pais|
+|**O impacto do problema é:**| Os alunos não são penalizados por suas indisciplinas, por causa da falta de comunicação|
+|**Uma solução seria:**| Criação de um bot ou app para comunicação com os pais|
 
 ## 2.2 Problemas a Serem Resolvidos
 |   |   |
 |---|---|
-|Problema|Descrição|
+|Comunicação|App ou bot no whatsapp para informar aos pais no caso de uma medida disciplinar ou suspensão|
+|||
 # 3. Descrição da Parte Interessada e do Usuário
 
 # 4. Visão Geral do Produto
