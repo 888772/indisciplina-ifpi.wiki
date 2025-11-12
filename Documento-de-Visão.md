@@ -1,12 +1,12 @@
 # 1. Escopo do Projeto
-A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos. Assim seria possível criar uma medida virtual para melhorar a comunicação entre instituição e pais. Para que os pais estejam atentos ao que seu filho "Apronta" na instituição.
+A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos. Assim seria possível criar uma medida virtual para melhorar a comunicação entre instituição e pais ou responsáveis. Para que os pais estejam atentos ao que seu filho "Apronta" na instituição.
 
 # 2. Problema
 ## 2.1 Instrução do Problema
 |   |   |
 |---|---|
-|**O Problema é:**| Comunicação da instituição com os pais sobre as indisciplinas de seus filhos|
-|**O que afeta:**| O acompanhamento dos pais sobre o comportamento dos alunos|
+|**O Problema é:**| Comunicação da instituição com os pais ou responsáveis sobre as indisciplinas de seus filhos|
+|**O que afeta:**| O acompanhamento dos pais ou responsáveis sobre o comportamento dos alunos|
 |**O impacto do problema é:**| Os alunos não são penalizados por suas indisciplinas, por causa da falta de comunicação|
 |**Uma solução seria:**| Criação de um app para comunicação com os pais|
 
@@ -22,13 +22,19 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Coordenação / Direção Escolar** | Será responsável por registrar as ocorrências e acionar o sistema de comunicação. Terá acesso a relatórios sobre as notificações enviadas.|
 |**Professores** | Poderão registrar advertências ou ocorrências disciplinares diretamente no sistema, facilitando o processo de comunicação.|
 |**Alunos** | Serão os sujeitos das notificações; o sistema visa incentivar comportamentos adequados através do acompanhamento dos responsáveis.|
+|**Equipe Pedagógica**| Serão Informadas sobre as ocorrências e terá os relatórios anexados no sistema|
 
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do produto
-
+O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um aplicativo para dispositivos móveis e/ou bot integrado ao WhatsApp, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
+ 
+O produto atuará como um elo entre os registros escolares e os responsáveis, assegurando que toda ocorrência gerada pelos docentes ou pela coordenação seja prontamente informada ao responsável, reforçando a colaboração entre família e instituição de ensino.
+ 
+Além disso, o sistema terá um painel administrativo para que a equipe escolar possa gerenciar, consultar e elaborar relatórios a respeito das ocorrências registradas.
 ## 4.2 Resumo dos Recursos
 
 # 5. Recursos do Produto (Funcionalidades)
+
 
 # 6. Restrições
 ## 6.1 Restrições de Design 
