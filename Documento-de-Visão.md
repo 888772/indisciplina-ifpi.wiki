@@ -16,7 +16,7 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Comunicação**|App ou bot no whatsapp para informar aos pais no caso de uma medida disciplinar ou suspensão|
 |**Falta da centralização de registros**| os registros serão centralizados no app para facilitar na criação de relatórios|
 # 3. Descrição da Parte Interessada e do Usuário
-|Part. Interessada/Usuário|Descrição|
+|Partes Interessada/Usuário|Descrição|
 |---|---|
 |**Pais ou Responsáveis** | Receberão notificações automáticas sobre ocorrências disciplinares, podendo acompanhar o comportamento do aluno em tempo real.|
 |**Coordenação / Direção Escolar** | Será responsável por registrar as ocorrências e acionar o sistema de comunicação. Terá acesso a relatórios sobre as notificações enviadas.|
@@ -38,11 +38,14 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 * Coordenação/Direção: terão controle total sobre os registros, podendo editar, excluir e gerar relatórios.
 * Pais/Responsáveis: receberão notificações imediatas sobre o comportamento dos alunos, via aplicativo ou WhatsApp.
 * Alunos: terão acesso ao próprio histórico de ocorrências, promovendo transparência e incentivo à boa conduta.
-* Equipe Pedagógica: Terão acesso as ocorrências e os registros
+* Equipe Pedagógica: Terão acesso as ocorrências e os registros.
 # 5. Recursos do Produto (Funcionalidades)
 |Requisito|Descrição|
 |---|---|
-|Registro de ocorrências| |
+|Registro de ocorrências||
+|Notificar indisciplina| Assim que uma ocorrência ser adicionada a um aluno, os pais ou responsáveis serão automaticamente notificados.|
+|Penalização| A penalização será anexada ao aluno, assim que a direção/coordenação escolher o grau e qual será ela.|
+|||
 # 6. Restrições
 ## 6.1 Restrições de Design 
 
