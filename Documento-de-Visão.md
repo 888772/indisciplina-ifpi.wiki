@@ -20,19 +20,19 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 
 |Nome|Descrição|Função|
 |---|---|---|
-|Time de Gerenciamento|Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
-|Pais ou Responsáveis|Responsáveis legais pelos alunos, que precisam acompanhar o comportamento dos filhos.|Receber notificações automáticas sobre ocorrências disciplinares e acompanhar a conduta do aluno em tempo real.|
-|Coordenação / Direção Escolar|Gestores responsáveis pelas ações administrativas e disciplinares da escola.|Registrar ocorrências, acionar o sistema de comunicação, aplicar penalizações e consultar relatórios.|
-|Professores|Docentes que acompanham o aluno no cotidiano escolar.|Registrar advertências e ocorrências disciplinares para agilizar o processo de comunicação com os responsáveis.|
+|**Time de Gerenciamento**|Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
+|**Pais ou Responsáveis**|Responsáveis legais pelos alunos, que precisam acompanhar o comportamento dos filhos.|Receber notificações automáticas sobre ocorrências disciplinares e acompanhar a conduta do aluno em tempo real.|
+|**Coordenação / Direção Escolar**|Gestores responsáveis pelas ações administrativas e disciplinares da escola.|Registrar ocorrências, acionar o sistema de comunicação, aplicar penalizações e consultar relatórios.|
+|**Professores**|Docentes que acompanham o aluno no cotidiano escolar.|Registrar advertências e ocorrências disciplinares para agilizar o processo de comunicação com os responsáveis.|
 
 ## 3.2 Resumo dos Usuários
 
 |Nome|Descrição|
 |---|---|
-|Alunos|Terão acesso ao próprio histórico de infrações disciplinares, podendo acompanhar seu comportamento e penalizações.|
-|Pais ou Responsáveis|Acompanharão as ocorrências disciplinares e receberão notificações imediatas sobre indisciplinas.|
-|Professores|Utilizarão o sistema para registrar ocorrências de forma rápida e prática.|
-|Coordenação / Direção Escolar|Farão a gestão das ocorrências, penalizações e relatórios.|
+|**Alunos**|Terão acesso ao próprio histórico de infrações disciplinares, podendo acompanhar seu comportamento e penalizações.|
+|**Pais ou Responsáveis**|Acompanharão as ocorrências disciplinares e receberão notificações imediatas sobre indisciplinas.|
+|**Professores**|Utilizarão o sistema para registrar ocorrências de forma rápida e prática.|
+|**Coordenação / Direção Escolar**|Farão a gestão das ocorrências, penalizações e relatórios.|
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do produto
 O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um aplicativo para dispositivos móveis e/ou bot integrado ao WhatsApp, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
@@ -43,20 +43,21 @@ Além disso, o sistema terá um painel administrativo para que a equipe escolar 
 ## 4.2 Resumo dos Recursos
 O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 
-* Professores: poderão registrar ocorrências disciplinares de forma simples e rápida.
-* Coordenação/Direção: terão controle total sobre os registros, podendo editar, excluir e gerar relatórios.
-* Pais/Responsáveis: receberão notificações imediatas sobre o comportamento dos alunos, via aplicativo ou WhatsApp.
-* Alunos: terão acesso ao próprio histórico de ocorrências, promovendo transparência e incentivo à boa conduta.
-* Equipe Pedagógica: Terão acesso as ocorrências e os registros.
+* **Professores**: poderão registrar ocorrências disciplinares de forma simples e rápida.
+* **Coordenação/Direção**: terão controle total sobre os registros, podendo editar, excluir e gerar relatórios.
+* **Pais/Responsáveis**: receberão notificações imediatas sobre o comportamento dos alunos, via aplicativo ou WhatsApp.
+* **Alunos**: terão acesso ao próprio histórico de ocorrências, promovendo transparência e incentivo à boa conduta.
+* **Equipe Pedagógica**: Terão acesso as ocorrências e os registros, para que ela analise-os e dê seu perecer.
+* **Time de Gerenciamento**: será responsável por administrar o projeto, acompanhar o desenvolvimento, garantir o cumprimento dos requisitos e realizar comunicação contínua com o cliente para alinhamentos e validações.
 # 5. Recursos do Produto (Funcionalidades)
 |Requisito|Descrição|
 |---|---|
-|Registro de ocorrências| O sistema permitirá o registro de ocorrências disciplinares, como atitudes inadequadas ou faltas. O registro incluirá informações como data, descrição do ocorrido, e o responsável pelo evento.|
-|Notificar indisciplina| Assim que uma ocorrência ser adicionada a um aluno, os pais ou responsáveis serão automaticamente notificados.|
-|Penalização| Após a direção ou coordenação analisarem a ocorrência, será possível aplicar uma penalização ao aluno. O grau da penalização e o tipo de punição (advertência, suspensão, etc.) serão selecionados pela equipe responsável e registrados no sistema, visíveis para os pais e para a própria instituição.|
-|Histórico de Ocorrências|O sistema permitirá que pais, professores, coordenação e alunos visualizem o histórico completo de ocorrências disciplinares. Isso permitirá um acompanhamento contínuo e facilitará a análise do comportamento do aluno ao longo do tempo.|
-|Relatórios de Desempenho|Além dos registros de indisciplina, seria interessante gerar relatórios mensais ou semestrais sobre o desempenho comportamental dos alunos. Esses relatórios poderiam incluir gráficos e comparações sobre o comportamento em sala de aula e medidas disciplinárias.|
-|Notificação de Reuniões ou Acompanhamentos|Caso a escola precise realizar uma reunião com os pais sobre o comportamento de um aluno, o sistema pode enviar notificações para agendar reuniões presenciais ou virtuais, com a possibilidade de os pais confirmarem a participação.|
+|**Registro de ocorrências**| O sistema permitirá o registro de ocorrências disciplinares, como atitudes inadequadas ou faltas. O registro incluirá informações como data, descrição do ocorrido, e o responsável pelo evento.|
+|**Notificar indisciplina**| Assim que uma ocorrência ser adicionada a um aluno, os pais ou responsáveis serão automaticamente notificados.|
+|**Penalização**| Após a direção ou coordenação analisarem a ocorrência, será possível aplicar uma penalização ao aluno. O grau da penalização e o tipo de punição (advertência, suspensão, etc.) serão selecionados pela equipe responsável e registrados no sistema, visíveis para os pais e para a própria instituição.|
+|**Histórico de Ocorrências**|O sistema permitirá que pais, professores, coordenação e alunos visualizem o histórico completo de ocorrências disciplinares. Isso permitirá um acompanhamento contínuo e facilitará a análise do comportamento do aluno ao longo do tempo.|
+|**Relatórios de Desempenho**|Além dos registros de indisciplina, seria interessante gerar relatórios mensais ou semestrais sobre o desempenho comportamental dos alunos. Esses relatórios poderiam incluir gráficos e comparações sobre o comportamento em sala de aula e medidas disciplinárias.|
+|**Notificação de Reuniões ou Acompanhamentos**|Caso a escola precise realizar uma reunião com os pais sobre o comportamento de um aluno, o sistema pode enviar notificações para agendar reuniões presenciais ou virtuais, com a possibilidade de os pais confirmarem a participação.|
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
 
