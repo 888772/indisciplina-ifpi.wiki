@@ -42,15 +42,21 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 # 5. Recursos do Produto (Funcionalidades)
 |Requisito|Descrição|
 |---|---|
-|Registro de ocorrências||
+|Registro de ocorrências| O sistema permitirá o registro de ocorrências disciplinares, como atitudes inadequadas ou faltas. O registro incluirá informações como data, descrição do ocorrido, e o responsável pelo evento.|
 |Notificar indisciplina| Assim que uma ocorrência ser adicionada a um aluno, os pais ou responsáveis serão automaticamente notificados.|
-|Penalização| A penalização será anexada ao aluno, assim que a direção/coordenação escolher o grau e qual será ela.|
-|||
-# 6. Restrições
-## 6.1 Restrições de Design 
+|Penalização| Após a direção ou coordenação analisarem a ocorrência, será possível aplicar uma penalização ao aluno. O grau da penalização e o tipo de punição (advertência, suspensão, etc.) serão selecionados pela equipe responsável e registrados no sistema, visíveis para os pais e para a própria instituição.|
+|Histórico de Ocorrências|O sistema permitirá que pais, professores, coordenação e alunos visualizem o histórico completo de ocorrências disciplinares. Isso permitirá um acompanhamento contínuo e facilitará a análise do comportamento do aluno ao longo do tempo.|
+|Relatórios de Desempenho|Além dos registros de indisciplina, seria interessante gerar relatórios mensais ou semestrais sobre o desempenho comportamental dos alunos. Esses relatórios poderiam incluir gráficos e comparações sobre o comportamento em sala de aula e medidas disciplinárias.|
+|Notificação de Reuniões ou Acompanhamentos|Caso a escola precise realizar uma reunião com os pais sobre o comportamento de um aluno, o sistema pode enviar notificações para agendar reuniões presenciais ou virtuais, com a possibilidade de os pais confirmarem a participação.|
+# 6. Casos de Uso
+## 6.1 Diagrama de Casos de Uso
 
-## 6.2 Restrições de Segurança
+## 6.2 Fluxo de Casos de Uso
 
-## 6.3 Restrições de Metodologia (Processo e Ferramentas)
+# 7. Restrições
 
-# 7. Fluxo do processo disciplinar
+##7.1 Restrições de Design
+
+##7.2 Restrições de Segurança
+
+##7.3 Restrições de Metodologia (Processos e Ferramentas)
