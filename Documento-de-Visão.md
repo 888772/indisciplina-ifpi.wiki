@@ -24,6 +24,18 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Alunos** | Serão os sujeitos das notificações; o sistema visa incentivar comportamentos adequados através do acompanhamento dos responsáveis.|
 |**Equipe Pedagógica**| Serão Informadas sobre as ocorrências e terá os relatórios anexados no sistema|
 
+## 3.1 Resumo das Partes Interessadas
+
+|||
+|---|---|
+|798564|9978974|
+
+## 3.2 Resumo dos Usuários
+
+|||
+|---|---|
+|98785465|98765465|
+
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do produto
 O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um aplicativo para dispositivos móveis e/ou bot integrado ao WhatsApp, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
