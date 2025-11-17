@@ -35,7 +35,7 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Coordenação / Direção Escolar**|Farão a gestão das ocorrências, penalizações e relatórios.|
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do produto
-O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um aplicativo para dispositivos móveis e/ou bot integrado ao WhatsApp, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
+O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um aplicativo para dispositivos móveis integrado ao SUAP, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
  
 O produto atuará como um elo entre os registros escolares e os responsáveis, assegurando que toda ocorrência gerada pelos docentes ou pela coordenação seja prontamente informada ao responsável, reforçando a colaboração entre família e instituição de ensino.
  
