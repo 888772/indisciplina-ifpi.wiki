@@ -16,26 +16,23 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Comunicação**|App ou bot no whatsapp para informar aos pais no caso de uma medida disciplinar ou suspensão|
 |**Falta da centralização de registros**| os registros serão centralizados no app para facilitar na criação de relatórios|
 # 3. Descrição da Parte Interessada e do Usuário
-|Partes Interessada/Usuário|Descrição|
-|---|---|
-|**Pais ou Responsáveis** | Receberão notificações automáticas sobre ocorrências disciplinares, podendo acompanhar o comportamento do aluno em tempo real.|
-|**Coordenação / Direção Escolar** | Será responsável por registrar as ocorrências e acionar o sistema de comunicação. Terá acesso a relatórios sobre as notificações enviadas.|
-|**Professores** | Poderão registrar advertências ou ocorrências disciplinares diretamente no sistema, facilitando o processo de comunicação.|
-|**Alunos** | Serão os sujeitos das notificações; o sistema visa incentivar comportamentos adequados através do acompanhamento dos responsáveis.|
-|**Equipe Pedagógica**| Serão Informadas sobre as ocorrências e terá os relatórios anexados no sistema|
-
 ## 3.1 Resumo das Partes Interessadas
 
-|||
-|---|---|
-|798564|9978974|
+|Nome|Descrição|Função|
+|---|---|---|
+|Time de Gerenciamento|Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
+|Pais ou Responsáveis|Responsáveis legais pelos alunos, que precisam acompanhar o comportamento dos filhos.|Receber notificações automáticas sobre ocorrências disciplinares e acompanhar a conduta do aluno em tempo real.|
+|Coordenação / Direção Escolar|Gestores responsáveis pelas ações administrativas e disciplinares da escola.|Registrar ocorrências, acionar o sistema de comunicação, aplicar penalizações e consultar relatórios.|
+|Professores|Docentes que acompanham o aluno no cotidiano escolar.|Registrar advertências e ocorrências disciplinares para agilizar o processo de comunicação com os responsáveis.|
 
 ## 3.2 Resumo dos Usuários
 
-|||
+|Nome|Descrição|
 |---|---|
-|98785465|98765465|
-
+|Alunos|Terão acesso ao próprio histórico de infrações disciplinares, podendo acompanhar seu comportamento e penalizações.|
+|Pais ou Responsáveis|Acompanharão as ocorrências disciplinares e receberão notificações imediatas sobre indisciplinas.|
+|Professores|Utilizarão o sistema para registrar ocorrências de forma rápida e prática.|
+|Coordenação / Direção Escolar|Farão a gestão das ocorrências, penalizações e relatórios.|
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do produto
 O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um aplicativo para dispositivos móveis e/ou bot integrado ao WhatsApp, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
