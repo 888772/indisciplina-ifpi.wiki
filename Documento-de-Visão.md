@@ -55,8 +55,8 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 
 # 7. Restrições
 
-##7.1 Restrições de Design
+## 7.1 Restrições de Design
 
-##7.2 Restrições de Segurança
+## 7.2 Restrições de Segurança
 
-##7.3 Restrições de Metodologia (Processos e Ferramentas)
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
