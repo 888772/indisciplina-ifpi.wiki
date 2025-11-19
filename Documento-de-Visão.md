@@ -13,14 +13,14 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 ## 2.2 Problemas a Serem Resolvidos
 |Problemas|Descrição|
 |---|---|
-|**Comunicação**|App ou bot no whatsapp para informar aos pais no caso de uma medida disciplinar ou suspensão|
+|**Comunicação**bot no whatsapp para informar aos pais no caso de uma medida disciplinar ou suspensão|
 |**Falta da centralização de registros**| os registros serão centralizados no app para facilitar na criação de relatórios|
 # 3. Descrição da Parte Interessada e do Usuário
 ## 3.1 Resumo das Partes Interessadas
 
 |Nome|Descrição|Função|
 |---|---|---|
-|**Time de Gerenciamento**|Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
+|**Time de Gerenciamento**|Grupo de Desenvolvimento|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
 |**Pais ou Responsáveis**|Responsáveis legais pelos alunos, que precisam acompanhar o comportamento dos filhos.|Receber notificações automáticas sobre ocorrências disciplinares e acompanhar a conduta do aluno em tempo real.|
 |**Coordenação**|Gestores responsáveis pelas ações administrativas e disciplinares da escola.|Registrar ocorrências, acionar o sistema de comunicação, aplicar penalizações e consultar relatórios.|
 |**Direção de Ensino**||
@@ -39,21 +39,20 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Direção Geral**||
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do produto
-O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um aplicativo para dispositivos móveis integrado ao SUAP, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
+O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um bot para whatsapp integrado ao SUAP, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
  
 O produto atuará como um elo entre os registros escolares e os responsáveis, assegurando que toda ocorrência gerada pelos docentes ou pela coordenação seja prontamente informada ao responsável, reforçando a colaboração entre família e instituição de ensino.
  
-Além disso, o sistema terá um painel administrativo para que a equipe escolar possa gerenciar, consultar e elaborar relatórios a respeito das ocorrências registradas.
+Além disso, o sistema do SUAP terá um lugar administrativo para que a equipe escolar possa gerenciar, consultar e elaborar relatórios a respeito das ocorrências registradas.
 ## 4.2 Resumo dos Recursos
 O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 
 * **Professores**: poderão registrar ocorrências disciplinares de forma simples e rápida.
-* **Coordenação**: terão controle total sobre os registros, podendo editar, excluir e gerar relatórios.
-* **Direção de Ensino**:
-* **Direção Geral**:
+* **Coordenação**: terão controle sobre os registros de adivertencias orais, podendo editar, excluir e gerar relatórios.
+* **Direção de Ensino**: terão controle sobre os registros de adivertencias orais, escritas e suspenções, podendo editar, excluir e gerar relatórios.
+* **Direção Geral**: terão controle sobre os registros de cancelamento da matrícula, podendo editar, excluir e gerar relatórios.
 * **Pais/Responsáveis**: receberão notificações imediatas sobre o comportamento dos alunos, via aplicativo ou WhatsApp.
 * **Alunos**: terão acesso ao próprio histórico de ocorrências, promovendo transparência e incentivo à boa conduta.
-* **Equipe Pedagógica**: Terão acesso as ocorrências e os registros, para que ela analise-os e dê seu perecer.
 * **Time de Gerenciamento**: será responsável por administrar o projeto, acompanhar o desenvolvimento, garantir o cumprimento dos requisitos e realizar comunicação contínua com o cliente para alinhamentos e validações.
 # 5. Recursos do Produto (Funcionalidades)
 |Requisito|Descrição|
