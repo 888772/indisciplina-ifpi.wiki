@@ -22,7 +22,9 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |---|---|---|
 |**Time de Gerenciamento**|Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
 |**Pais ou Responsáveis**|Responsáveis legais pelos alunos, que precisam acompanhar o comportamento dos filhos.|Receber notificações automáticas sobre ocorrências disciplinares e acompanhar a conduta do aluno em tempo real.|
-|**Coordenação / Direção Escolar**|Gestores responsáveis pelas ações administrativas e disciplinares da escola.|Registrar ocorrências, acionar o sistema de comunicação, aplicar penalizações e consultar relatórios.|
+|**Coordenação**|Gestores responsáveis pelas ações administrativas e disciplinares da escola.|Registrar ocorrências, acionar o sistema de comunicação, aplicar penalizações e consultar relatórios.|
+|Direção de Ensino||
+|Direção Geral||
 |**Professores**|Docentes que acompanham o aluno no cotidiano escolar.|Registrar advertências e ocorrências disciplinares para agilizar o processo de comunicação com os responsáveis.|
 
 ## 3.2 Resumo dos Usuários
