@@ -48,7 +48,9 @@ Além disso, o sistema terá um painel administrativo para que a equipe escolar 
 O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 
 * **Professores**: poderão registrar ocorrências disciplinares de forma simples e rápida.
-* **Coordenação/Direção**: terão controle total sobre os registros, podendo editar, excluir e gerar relatórios.
+* **Coordenação**: terão controle total sobre os registros, podendo editar, excluir e gerar relatórios.
+* **Direção de Ensino**:
+* **Direção Geral**:
 * **Pais/Responsáveis**: receberão notificações imediatas sobre o comportamento dos alunos, via aplicativo ou WhatsApp.
 * **Alunos**: terão acesso ao próprio histórico de ocorrências, promovendo transparência e incentivo à boa conduta.
 * **Equipe Pedagógica**: Terão acesso as ocorrências e os registros, para que ela analise-os e dê seu perecer.
