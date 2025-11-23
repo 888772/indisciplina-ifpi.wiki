@@ -69,9 +69,78 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 ## 6.2 Fluxo de Casos de Uso
 
 # 7. Restrições
-
 ## 7.1 Restrições de Design
-
+|Funções|Descrições|
+|---|---|
+|Integração obrigatória com o SUAP|O sistema deve funcionar integrado ao SUAP, utilizando sua base de dados institucional, padrões de autenticação e permissões de acesso.|
+|Interface compatível com dispositivos móveis|Como o público principal (pais, responsáveis e docentes) utiliza smartphones, o sistema deve ser responsivo ou possuir interface simplificada via WhatsApp.|
+|Notificações automáticas sem intervenção manual|O design deve permitir que notificações sejam enviadas assim que uma ocorrência for registrada, sem etapas adicionais.|
+|Simplicidade de uso|Professores e coordenação devem registrar ocorrências em poucos passos. O design deve evitar telas complexas ou excesso de informações.|
 ## 7.2 Restrições de Segurança
+* Autenticação pelo SUAP:
+Todos os usuários internos (professores, coordenação, direções) devem autenticar-se exclusivamente com a conta institucional SUAP.
 
+* Privacidade de dados sensíveis:
+Ocorrências disciplinares são dados privados do aluno, logo o sistema deve seguir a LGPD, garantindo:
+
+    * Minimização de dados enviados aos responsáveis
+
+    * Criptografia em trânsito e, se possível, em repouso
+
+    * Restrição de acesso somente a perfis autorizados
+
+* Logs obrigatórios:
+Todas as ações (registro, edição e exclusão de ocorrências, envio de notificações, aplicação de penalidades) devem ser registradas em logs internos para auditoria.
+
+* Controle de permissões:
+Direção Geral, Direção de Ensino e Coordenação possuem níveis de acesso distintos, e o sistema deve impedir que usuários realizem ações acima de sua permissão.
+
+* Proteção contra uso indevido do Bot:
+O bot do WhatsApp deve enviar mensagens apenas para números cadastrados, prevenindo:
+
+    * envio incorreto
+
+    * spoofing
+
+    * mensagens duplicadas
+
+* Integridade dos dados:
+Uma ocorrência não pode ser apagada sem justificativa e autorização adequada. Alterações devem ser rastreáveis.
 ## 7.3 Restrições de Metodologia (Processos e Ferramentas)
+
+* Metodologia Ágil:
+O projeto deverá seguir uma metodologia ágil (Scrum ou Kanban), com:
+
+    * Sprints curtas
+
+    * Reuniões de revisão
+
+    * Backlog priorizado
+
+* Ferramentas obrigatórias:
+
+    * Git/GitHub ou GitLab para controle de versão
+
+    * SUAP API (quando disponível) para integração
+
+    * Ferramenta de gerenciamento: Jira, Trello ou GitHub Projects
+
+    * Ferramentas de comunicação: WhatsApp Cloud API ou API de terceiros compatível
+
+* Padronização de código:
+O time deve seguir convenções de estilo (PEP8 para Python, por exemplo).
+
+* Ambientes definidos:
+O projeto deve ter:
+
+    * ambiente de desenvolvimento
+
+    * ambiente de testes
+
+    * ambiente de produção
+
+* Documentação contínua:
+Toda entrega deve vir acompanhada de documentação mínima (ERs, diagramas, instruções para uso e API).
+
+* Restrições de testes:
+Testes devem ser realizados com dados fictícios, nunca com alunos reais, para evitar violação à LGPD.
