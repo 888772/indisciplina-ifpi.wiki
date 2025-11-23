@@ -67,6 +67,134 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 ## 6.1 Diagrama de Casos de Uso
 
 ## 6.2 Fluxo de Casos de Uso
+**UC01 – Registrar Ocorrência Disciplinar**
+**Ator Primário: Professor / Coordenação**
+**Atores Secundários: Pais/Responsáveis (via notificação), Sistema de Comunicação Disciplinar**
+**Pré-condição:**
+
+* Usuário autenticado no SUAP.
+
+* Aluno selecionado existe no sistema.
+
+**Fluxo Principal:**
+
+1. O ator acessa o módulo de Registro de Ocorrência.
+
+2. O ator seleciona o aluno e o tipo de ocorrência.
+
+3. O ator descreve o ocorrido.
+
+4. O ator confirma o registro.
+
+5. O sistema salva a ocorrência.
+
+6. O sistema aciona o UC02 (Notificar Indisciplina) via relação <<include>>.
+
+7. O sistema exibe mensagem de sucesso.
+
+**Fluxos Alternativos:**
+
+* A1 – Dados incompletos: Sistema solicita correção.
+
+* A2 – Falha na comunicação: Ocorrência é salva e o sistema agenda a notificação.
+
+**UC02 – Notificar Indisciplina (<<include>> de UC01)**
+**Ator Primário: Sistema**
+**Atores Secundários: Pais/Responsáveis**
+**Fluxo Principal:**
+
+1. O sistema identifica o responsável do aluno.
+
+2. O sistema envia a notificação via WhatsApp/App.
+
+3. O sistema registra o log do envio.
+
+**Fluxos Alternativos:**
+
+* A1 – Número inválido: Sistema registra falha e informa a coordenação.
+
+**UC03 – Aplicar Penalização**
+**Ator Primário: Coordenação / Direção de Ensino / Direção Geral**
+**Pré-condição:**
+
+* Ocorrência disciplinar já registrada.
+
+Fluxo Principal:
+
+1. O ator acessa a ocorrência pendente.
+
+2. O ator seleciona o tipo de penalização (advertência, suspensão etc.).
+
+3. O ator confirma.
+
+4. O sistema registra a penalização.
+
+5. O sistema atualiza o histórico do aluno.
+
+**Fluxos Alternativos:**
+
+* A1 – Penalização inválida: Sistema solicita ajuste.
+
+**UC04 – Visualizar Histórico de Ocorrências**
+**Atores: Professor, Coordenação, Direção de Ensino, Direção Geral, Aluno, Pais/Responsáveis**
+**Fluxo Principal:**
+
+1. O ator acessa o módulo de Histórico.
+
+2. O ator seleciona o aluno (exceto alunos e responsáveis, que veem apenas o próprio histórico).
+
+3. O sistema exibe a lista de ocorrências e penalizações.
+
+**UC05 – Gerar Relatórios de Desempenho**
+**Atores: Coordenação, Direção de Ensino, Direção Geral**
+**Fluxo Principal:**
+
+1. O ator acessa o módulo de Relatórios.
+
+2. O ator seleciona o período (mensal/semestral).
+
+3. O sistema processa os dados.
+
+4. O sistema gera relatório com gráficos e métricas.
+
+**UC06 – Notificar Reunião/Acompanhamento**
+**Atores: Coordenação / Direção de Ensino / Direção Geral**
+**Relacionamentos: <<include>> para UC07**
+**Fluxo Principal:**
+
+1. O ator cria uma convocação de reunião.
+
+2. O ator adiciona data, assunto e aluno(s).
+
+3. O sistema envia a notificação aos responsáveis.
+
+4. O sistema aciona o UC07 (<<include>>).
+
+**UC07 – Confirmar Participação na Reunião**
+**Ator Primário: Pais/Responsáveis**
+**Fluxo Principal:**
+
+1. O responsável recebe a notificação da reunião.
+
+2. O responsável clica no link ou responde ao bot.
+
+3. O sistema registra a confirmação.
+
+**Fluxo Alternativo:**
+
+* A1 – Responsável recusa a presença: Sistema registra e notifica a escola.
+
+**UC08 – Receber Notificação de Reunião**
+**Ator Primário: Pais/Responsáveis**
+**Descrição:**
+
+Este caso de uso ocorre sempre que UC06 é executado.
+
+**Fluxo Principal:**
+
+1. Sistema envia a mensagem da reunião.
+
+2. O responsável recebe a notificação no WhatsApp/App.
 
 # 7. Restrições
 ## 7.1 Restrições de Design
