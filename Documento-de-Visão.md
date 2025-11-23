@@ -23,8 +23,8 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Time de Gerenciamento**|Grupo de Desenvolvimento|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
 |**Pais ou Responsáveis**|Responsáveis legais pelos alunos, que precisam acompanhar o comportamento dos filhos.|Receber notificações automáticas sobre ocorrências disciplinares e acompanhar a conduta do aluno em tempo real.|
 |**Coordenação**|Gestores responsáveis pelas ações administrativas e disciplinares da escola.|Registrar ocorrências, acionar o sistema de comunicação, aplicar penalizações e consultar relatórios.|
-|**Direção de Ensino**||
-|**Direção Geral**||
+|**Direção de Ensino**|Setor responsável pelo acompanhamento pedagógico, disciplinar e pela organização das atividades escolares. Supervisiona coordenações, docentes e o cumprimento das normas institucionais.|Monitorar e validar registros disciplinares; analisar penalizações mais graves; supervisionar o uso do sistema; gerar relatórios institucionais; garantir que os processos disciplinares sigam a Organização Didática do IFPI.|
+|**Direção Geral**|Administração máxima do campus, responsável por decisões institucionais e pelo cumprimento das políticas acadêmicas e administrativas.|Analisar casos disciplinares críticos; autorizar suspensões e cancelamentos de matrícula; supervisionar o funcionamento geral do sistema; acessar relatórios estratégicos para tomada de decisões.|
 |**Professores**|Docentes que acompanham o aluno no cotidiano escolar.|Registrar advertências e ocorrências disciplinares para agilizar o processo de comunicação com os responsáveis.|
 
 ## 3.2 Resumo dos Usuários
@@ -35,8 +35,8 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 |**Pais ou Responsáveis**|Acompanharão as ocorrências disciplinares e receberão notificações imediatas sobre indisciplinas.|
 |**Professores**|Utilizarão o sistema para registrar ocorrências de forma rápida e prática.|
 |**Coordenação**|Farão a gestão das ocorrências, penalizações e relatórios.|
-|**Direção de Ensino**||
-|**Direção Geral**||
+|**Direção de Ensino**|Utilizará o sistema para validar penalizações, acompanhar relatórios gerais de disciplina e supervisionar o cumprimento das normas institucionais.|
+|**Direção Geral**|Terá acesso aos registros completos, relatórios institucionais e poderá validar penalizações graves, como suspensão ou cancelamento de matrícula.|
 # 4. Visão Geral do Produto
 ## 4.1 Perspectiva do produto
 O sistema sugerido funcionará como um instrumento digital de comunicação escolar, com o objetivo de aprimorar a relação entre a instituição de ensino e os responsáveis.  Ele é um bot para whatsapp integrado ao SUAP, possibilitando o envio automático, ágil e seguro de notificações de incidentes disciplinares.
