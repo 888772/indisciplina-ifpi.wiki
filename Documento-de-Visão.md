@@ -65,6 +65,7 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 |**Notificação de Reuniões ou Acompanhamentos**|Caso a escola precise realizar uma reunião com os pais sobre o comportamento de um aluno, o sistema pode enviar notificações para agendar reuniões presenciais ou virtuais, com a possibilidade de os pais confirmarem a participação.|
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
+<img src="https://i.imgur.com/zBbZv5U.jpeg" alt="Diagrama">
 
 ## 6.2 Fluxo de Casos de Uso
 **UC01 – Registrar Ocorrência Disciplinar**
