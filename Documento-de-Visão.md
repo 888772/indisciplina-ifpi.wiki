@@ -13,7 +13,7 @@ A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos
 ## 2.2 Problemas a Serem Resolvidos
 |Problemas|Descrição|
 |---|---|
-|**Comunicação**bot no whatsapp para informar aos pais no caso de uma medida disciplinar ou suspensão|
+|**Comunicação**|bot no whatsapp ou o app para informar aos pais no caso de uma medida disciplinar ou suspensão|
 |**Falta da centralização de registros**| os registros serão centralizados no app para facilitar na criação de relatórios|
 # 3. Descrição da Parte Interessada e do Usuário
 ## 3.1 Resumo das Partes Interessadas
