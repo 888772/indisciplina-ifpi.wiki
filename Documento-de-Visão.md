@@ -73,7 +73,7 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 **Atores Secundários: Pais/Responsáveis (via notificação), Sistema de Comunicação Disciplinar**
 **Pré-condição:**
 
-* Usuário autenticado no SUAP.
+* Pessoa autenticado no SUAP.
 
 * Aluno selecionado existe no sistema.
 
