@@ -56,11 +56,13 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 * **Pais/Responsáveis**: receberão notificações imediatas sobre o comportamento dos alunos, via aplicativo ou WhatsApp.
 * **Alunos**: terão acesso ao próprio histórico de ocorrências, promovendo transparência e incentivo à boa conduta.
 * **Time de Gerenciamento**: será responsável por administrar o projeto, acompanhar o desenvolvimento, garantir o cumprimento dos requisitos e realizar comunicação contínua com o cliente para alinhamentos e validações.
+
 # 5. Recursos do Produto (Funcionalidades)
 |Requisito|Descrição|
 |---|---|
 |**Registro de ocorrências**| O sistema permitirá o registro de ocorrências disciplinares, como atitudes inadequadas ou faltas. O registro incluirá informações como data, descrição do ocorrido, e o responsável pelo evento.|
 |**Notificar indisciplina**| Assim que uma ocorrência ser adicionada a um aluno, os pais ou responsáveis serão automaticamente notificados.|
+|**Assinatura Digital**| Os Gestores, Alunos e pais poderão assinar digitalmente formalizar a penalidade.|
 |**Penalização**| Após a direção ou coordenação analisarem a ocorrência, será possível aplicar uma penalização ao aluno. O grau da penalização e o tipo de punição (advertência, suspensão, etc.) serão selecionados pela equipe responsável e registrados no sistema, visíveis para os pais e para a própria instituição.|
 |**Histórico de Ocorrências**|O sistema permitirá que pais, professores, coordenação e alunos visualizem o histórico completo de ocorrências disciplinares. Isso permitirá um acompanhamento contínuo e facilitará a análise do comportamento do aluno ao longo do tempo.|
 |**Relatórios de Desempenho**|Além dos registros de indisciplina, seria interessante gerar relatórios mensais ou semestrais sobre o desempenho comportamental dos alunos. Esses relatórios poderiam incluir gráficos e comparações sobre o comportamento em sala de aula e medidas disciplinárias.|
@@ -131,6 +133,8 @@ Fluxo Principal:
 3. O ator confirma.
 
 4. O sistema registra a penalização.
+
+6. O sistema espera a assinatura (digital ou não) para aplicar a penalização.
 
 5. O sistema atualiza o histórico do aluno.
 
