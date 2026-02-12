@@ -4,7 +4,8 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo.
 
-![Diagrama Classes INF (1)](https://github.com/user-attachments/assets/a23ed3f2-1531-446a-850c-d0339bcb8ebf)
+![Diagrama Classes INF (2)](https://github.com/user-attachments/assets/f418232e-647b-4241-bb8a-c204e89a3fc7)
+
 
 
 # 3. Catálogo de Classes
