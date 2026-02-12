@@ -1,5 +1,7 @@
 # 1. Escopo do Projeto
-A escola está com dificuldade em comunicar aos pais as indisciplinas dos alunos. Assim seria possível criar uma medida virtual para melhorar a comunicação entre instituição e pais ou responsáveis. Para que os pais estejam atentos ao que seu filho "Apronta" na instituição. 
+A gestão de infrações disciplinares no ambiente escolar é um processo crítico que envolve alunos, responsáveis, professores, coordenação e direção. Atualmente, esse processo ocorre de forma fragmentada, manual e com baixa rastreabilidade, gerando atrasos, falhas de comunicação e dificuldade no controle de reincidências.
+
+Este documento apresenta a visão do Sistema de Gestão de Infrações Escolares, cujo objetivo é informatizar e padronizar esse processo, garantindo transparência, agilidade e confiabilidade.
 
 # 2. Problema
 ## 2.1 Instrução do Problema
@@ -106,7 +108,7 @@ O sistema oferecerá funcionalidades para diferentes perfis de usuário:
 
 1. O sistema identifica o responsável do aluno.
 
-2. O sistema envia a notificação via WhatsApp/App.
+2. O sistema deverá enviar notificações automáticas de ocorrência disciplinar em até 30 segundos após o registro, usando a API WhatsApp Cloud.
 
 3. O sistema registra o log do envio.
 
@@ -202,9 +204,9 @@ Este caso de uso ocorre sempre que UC06 é executado.
 |Funções|Descrições|
 |---|---|
 |Integração obrigatória com o SUAP|O sistema deve funcionar integrado ao SUAP, utilizando sua base de dados institucional, padrões de autenticação e permissões de acesso.|
-|Interface compatível com dispositivos móveis|Como o público principal (pais, responsáveis e docentes) utiliza smartphones, o sistema deve ser responsivo ou possuir interface simplificada via WhatsApp.|
-|Notificações automáticas sem intervenção manual|O design deve permitir que notificações sejam enviadas assim que uma ocorrência for registrada, sem etapas adicionais.|
-|Simplicidade de uso|Professores e coordenação devem registrar ocorrências em poucos passos. O design deve evitar telas complexas ou excesso de informações.|
+|Interface compatível com dispositivos móveis| Como o público principal (pais, responsáveis e docentes) utiliza smartphones, o sistema deve ser responsivo ou possuir interface simplificada via WhatsApp.|
+|Notificações automáticas sem intervenção manual| O design deve permitir que notificações sejam enviadas assim que uma ocorrência for registrada, sem etapas adicionais.|
+|Simplicidade de uso| Professores e coordenação devem registrar ocorrências em poucos passos. O design deve evitar telas complexas ou excesso de informações.|
 ## 7.2 Restrições de Segurança
 * Autenticação pelo SUAP:
 Todos os usuários internos (professores, coordenação, direções) devem autenticar-se exclusivamente com a conta institucional SUAP.
